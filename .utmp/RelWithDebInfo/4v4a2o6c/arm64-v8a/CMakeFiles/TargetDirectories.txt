@@ -1,0 +1,5 @@
+C:/Files/Unity_Games/Iris/.utmp/RelWithDebInfo/4v4a2o6c/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Files/Unity_Games/Iris/.utmp/RelWithDebInfo/4v4a2o6c/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Files/Unity_Games/Iris/.utmp/RelWithDebInfo/4v4a2o6c/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Files/Unity_Games/Iris/.utmp/RelWithDebInfo/4v4a2o6c/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Files/Unity_Games/Iris/.utmp/RelWithDebInfo/4v4a2o6c/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
